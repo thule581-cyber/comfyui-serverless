@@ -1,7 +1,7 @@
 # comfyui-serverless
 
 RunPod Serverless worker image for ComfyUI image generation (Haruka).
-Thin layer over `runpod/worker-comfyui:5.11.0-base` that registers the
+Thin layer over `runpod/worker-comfyui:5.10.0-base` that registers the
 `haruka-lora` network volume's model folders (`/runpod-volume/ComfyUI/models`,
 plus `/workspace/ComfyUI/models` for Pod-style mounts) in
 `extra_model_paths.yaml`. No models are baked into the image; the checkpoint
