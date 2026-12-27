@@ -34,3 +34,17 @@ haruka_workspace_comfy:
   upscale_models: models/upscale_models/
   vae: models/vae/
   unet: models/unet/
+haruka_volume_root:
+  base_path: /runpod-volume
+  checkpoints: models/
+  loras: |
+    output/
+    ComfyUI/models/loras/
+  clip: ComfyUI/models/clip/
+  clip_vision: ComfyUI/models/clip_vision/
+  configs: ComfyUI/models/configs/
+  controlnet: ComfyUI/models/controlnet/
+  embeddings: ComfyUI/models/embeddings/
+  upscale_models: ComfyUI/models/upscale_models/
+  vae: ComfyUI/models/vae/
+  unet: ComfyUI/models/unet/
