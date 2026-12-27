@@ -5,7 +5,7 @@
 # Serverless workers the same volume root is mounted at /runpod-volume, so the
 # models live under /runpod-volume/ComfyUI/models. extra_model_paths.yaml
 # registers all candidate roots so the same workflows keep working.
-FROM runpod/worker-comfyui:5.11.0-base
+FROM runpod/worker-comfyui:5.10.0-base
 
 LABEL org.opencontainers.image.source=https://github.com/thule581-cyber/comfyui-serverless
 
