@@ -48,3 +48,11 @@ haruka_volume_root:
   upscale_models: ComfyUI/models/upscale_models/
   vae: ComfyUI/models/vae/
   unet: ComfyUI/models/unet/
+wan_models:
+  base_path: /runpod-volume/wan-models
+  diffusion_models: diffusion_models/
+  unet: diffusion_models/
+  text_encoders: text_encoders/
+  clip: text_encoders/
+  vae: vae/
+  loras: loras/
